@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "175374764230",
+    "project_id": "workout-application-73342",
+    "storage_bucket": "workout-application-73342.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:175374764230:android:008e43a2c942dbf614efc7",
+        "android_client_info": {
+          "package_name": "com.smartworkout.work_out_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKk99gg7zB_TRKChdU6Qg13sVhg10WTD8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
